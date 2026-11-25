@@ -1,0 +1,67 @@
+Volatility 3 Framework 2.28.3
+
+Module offset	List	Kset	Tree	Bug	Ftrace	Exit	Taint	Signed	State	Used by	Uses	Src Version hash	Module Name	Version	Args
+
+0xffffc08ed540	True	True	True	True	False	True	0x0	True	LIVE	0	1	8E24DC4CDBEC8369DDC05FD	vboxsf		
+0xffffc092d940	True	True	True	True	False	True	0x0	True	LIVE	0	0	16FD3AC80243114AAEF228C	tls		
+0xffffc08e24c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	789587068F031BCB6B7CC28	binfmt_misc		
+0xffffc0914440	True	True	True	True	False	True	0x0	True	LIVE	0	1	179BB64D4A6C3FF4D09343E	intel_rapl_msr		
+0xffffc090cfc0	True	True	True	True	False	True	0x0	True	LIVE	1	0	1A6CD3E93CFE72E64572205	intel_rapl_common		
+0xffffc08fe7c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	35C88506518892F951C3966	joydev		
+0xffffc08dadc0	True	True	True	True	False	True	0x0	True	LIVE	0	0	D25E4863AF63A700B7DF60F	rapl		
+0xffffc08d3a00	True	True	True	True	False	True	0x0	True	LIVE	1	0	ACE80FCE988A22AAF15B971	vboxguest		
+0xffffc08c6180	True	True	True	True	False	True	0x0	True	LIVE	0	0	88B38FB779492C9AEC9736A	input_leds		
+0xffffc08c1200	True	True	True	True	False	True	0x0	True	LIVE	0	0	C7AA10846748E15FE8788C7	mac_hid		
+0xffffc0551340	True	True	True	True	False	True	0x0	True	LIVE	0	0	2848635162A92E0C1D3F3BA	serio_raw		
+0xffffc0862cc0	True	True	True	True	False	True	0x0	True	LIVE	0	0	0DF0D121052268333E31209	cfg80211		
+0xffffc07865c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	AF4E831A38BD19B7DBADE18	dm_multipath		
+0xffffc077b1c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	D3F85141CF342DD884BF53D	scsi_dh_rdac	01.00.0000.0000	
+0xffffc076d140	True	True	True	True	False	True	0x0	True	LIVE	0	0	250C13E9009A45CA3A7A138	scsi_dh_emc		
+0xffffc054b1c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	F75D5B73B4A708F2DEC0E59	scsi_dh_alua	2.0	
+0xffffc04e4100	True	True	True	True	False	True	0x0	True	LIVE	0	0	5C1A2DBC7E64E4337C0622F	msr		
+0xffffc03351c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	55086F4C6D8C3AEFFEB1679	efi_pstore		
+0xffffc07745c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	13E3D6494DA5DC4600D5AD3	dmi_sysfs		
+0xffffc07678c0	True	True	True	True	False	True	0x0	True	LIVE	0	1	AA1B435D6293F1D3D91A1DF	ip_tables		
+0xffffc0758c40	True	True	True	True	False	True	0x0	True	LIVE	1	0	8C1E903E7AAF558F7B4C469	x_tables		
+0xffffc074bac0	True	True	True	True	False	True	0x0	True	LIVE	0	0	3FE4275A208670734FFEBF0	autofs4		
+0xffffc06e4140	True	True	True	True	False	True	0x0	True	LIVE	0	3	4AB8DEE41D0553CD9C0F0F6	btrfs		
+0xffffc0491ac0	True	True	True	True	False	True	0x0	True	LIVE	0	0	0A4ABA70A09EFC417F46DE2	blake2b_generic		
+0xffffc05629c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	569783F451007B1ED21ECF1	raid10		
+0xffffc053d100	True	True	True	True	False	True	0x0	True	LIVE	0	7	408D136C08059499937059A	raid456		
+0xffffc0378480	True	True	True	True	False	False	0x0	True	LIVE	1	5	062F9612BD09B480935227F	async_raid6_recov		
+0xffffc0371100	True	True	True	True	False	False	0x0	True	LIVE	2	1	6B1E7FF95EAC2758C9CD924	async_memcpy		
+0xffffc04ca280	True	True	True	True	False	True	0x0	True	LIVE	2	3	6135C3A1A03DA6A7CCBE102	async_pq		
+0xffffc04a4200	True	True	True	True	False	False	0x0	True	LIVE	3	2	3873C8882F41B45E33800A4	async_xor		
+0xffffc049e100	True	True	True	True	False	True	0x0	True	LIVE	5	0	08915ACF300183F5A43051C	async_tx		
+0xffffc0498180	True	True	True	True	False	True	0x0	True	LIVE	2	0	A4AC088027BB38702BBF9A9	xor		
+0xffffc0512d40	True	True	True	True	False	True	0x0	True	LIVE	4	0	0E4136BA4B1A3C1F3F6EE15	raid6_pq		
+0xffffc03da040	True	True	True	True	False	True	0x0	True	LIVE	2	0	1F5ECE6FF560470A2A03FA9	libcrc32c		
+0xffffc044b680	True	True	True	True	False	True	0x0	True	LIVE	0	0	446585F41868A85AE33A4F7	raid1		
+0xffffc033c680	True	True	True	True	False	True	0x0	True	LIVE	0	0	2A074B85A6425EE3BCB8CA9	raid0		
+0xffffc03212c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	1D8B146F0FD19FD985184FA	multipath		
+0xffffc031b1c0	True	True	True	True	False	True	0x0	True	LIVE	0	0	927FC615E125E50F6661536	linear		
+0xffffc0330280	True	True	True	True	False	True	0x0	True	LIVE	0	0	5339B432C48A611B9D3C5E1	crct10dif_pclmul		
+0xffffc0327280	True	True	True	True	False	True	0x0	True	LIVE	0	0	21891D50DCAD55A39B41380	crc32_pclmul		
+0xffffc0315280	True	True	True	True	False	True	0x0	True	LIVE	0	1	72119333BB6554EB38929A6	polyval_clmulni		
+0xffffc030c280	True	True	True	True	False	True	0x0	True	LIVE	1	0	5D09E15648AE5956ADAF965	polyval_generic		
+0xffffc024d4c0	True	True	True	True	False	True	0x0	True	LIVE	0	1	87DA1340BB06E321CB9326A	ghash_clmulni_intel		
+0xffffc04f3d80	True	True	True	True	False	True	0x0	True	LIVE	0	0	280D8B8F369825CD0CBB047	sha512_ssse3		
+0xffffc04de680	True	True	True	True	False	True	0x0	True	LIVE	0	4	35144957DB11D7CDAA1F7F6	vboxvideo		
+0xffffc04d33c0	True	True	True	True	False	False	0x0	True	LIVE	1	4	9E5574DC597140FD4EF44B2	drm_vram_helper		
+0xffffc03ca080	True	True	True	True	False	False	0x0	True	LIVE	2	2	BA1DC862AF57F41D9149F88	drm_ttm_helper		
+0xffffc04bbb00	True	True	True	True	False	False	0x0	True	LIVE	2	1	D44EF01139CA22485E193DD	ttm		
+0xffffc04726c0	True	True	True	True	False	False	0x0	True	LIVE	2	4	FE4CA8877561ECE55EC2512	drm_kms_helper		
+0xffffc03bd040	True	True	True	True	False	False	0x0	True	LIVE	1	0	9AE55C46744784F744593B5	syscopyarea		
+0xffffc0432300	True	True	True	True	False	True	0x0	True	LIVE	0	1	991675A3DE39E490197FF59	aesni_intel		
+0xffffc03b84c0	True	True	True	True	False	False	0x0	True	LIVE	1	0	8C52375ED2FD9FC65846DA8	sysfillrect		
+0xffffc03b2340	True	True	True	True	False	False	0x0	True	LIVE	1	0	7584D656DBFA9D080992211	sysimgblt		
+0xffffc0234100	True	True	True	True	False	False	0x0	True	LIVE	1	1	97509D0C432E67D3007BE03	crypto_simd		
+0xffffc03d3340	True	True	True	True	False	True	0x0	True	LIVE	2	0	BC77B79DA871D0D3F8BA23D	cryptd		
+0xffffc03c5700	True	True	True	True	False	True	0x0	True	LIVE	0	0	99F53449DBC34F2BC61324F	i2c_piix4		
+0xffffc03a4280	True	True	True	True	False	True	0x0	True	LIVE	0	0	5245798076B29A6CC91585F	psmouse		
+0xffffc0364700	True	True	True	True	False	True	0x0	True	LIVE	0	0	87C1C5B801665261D11B4CB	e1000		
+0xffffc02ca900	True	True	True	True	False	True	0x0	True	LIVE	5	0	FAFFBD886D0E0C66F815A15	drm		
+0xffffc0254600	True	True	True	True	False	True	0x0	True	LIVE	0	0	FEC2B9041FACF39D545F081	pata_acpi	0.2.3	
+0xffffc02467c0	True	True	True	True	False	True	0x0	True	LIVE	0	1	912CE3B60072E0A057251C2	video		
+0xffffc022d780	True	True	True	True	False	True	0x0	True	LIVE	1	0	A006548D6659000FF1BC7EA	wmi		
+0xffffc0940b00	False	True	True	True	True	True	0x3000	False	LIVE	0	0	9388DA95287C36F95CEC1CD	brokepkg	0.8	
