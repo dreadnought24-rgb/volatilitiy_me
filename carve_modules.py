@@ -66,7 +66,7 @@ class CarveModules(plugins.PluginInterface):
     kurangi dengan daftar modul yang dikenal (linux.lsmod)."""
 
     _required_framework_version = (2, 0, 0)
-    _version = (0, 2, 0)
+    _version = (0, 2, 1)
 
     @classmethod
     def get_requirements(cls) -> List[interfaces.configuration.RequirementInterface]:
@@ -76,8 +76,8 @@ class CarveModules(plugins.PluginInterface):
                 description="Linux kernel",
                 architectures=constants.architectures.LINUX_ARCHS,
             ),
-            requirements.PluginRequirement(
-                name="lsmod", plugin=lsmod.Lsmod, version=(2, 0, 0)
+            requirements.VersionRequirement(
+                name="lsmod", component=lsmod.Lsmod, version=(2, 0, 0)
             ),
             requirements.BooleanRequirement(
                 name="show_all",
